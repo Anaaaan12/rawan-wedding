@@ -366,8 +366,9 @@
                     
                     <hr style="border: 0; border-top: 1px dashed var(--beige-3); margin: 20px 0;">
                     
-                    <p class="ar" style="font-weight: bold; font-size: 1.4em; color: var(--text-dark);">الساعة ٤:٠٠ عصراً</p>
-                    <p class="en">4:00 PM</p>
+                    <!-- التعديل للساعة 3 تم هنا -->
+                    <p class="ar" style="font-weight: bold; font-size: 1.4em; color: var(--text-dark);">الساعة ٣:٠٠ عصراً</p>
+                    <p class="en">3:00 PM</p>
                 </div>
             </div>
 
@@ -434,7 +435,8 @@
 
         document.body.style.overflowY = 'hidden';
 
-        const countDownDate = new Date("Oct 2, 2026 16:00:00").getTime();
+        // تعديل العداد التنازلي ليكون الساعة 3 (أي 15:00:00 بنظام الـ 24 ساعة)
+        const countDownDate = new Date("Oct 2, 2026 15:00:00").getTime();
 
         const x = setInterval(function() {
             const now = new Date().getTime();
